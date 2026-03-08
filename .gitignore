@@ -1,0 +1,6 @@
+# Root gitignore
+node_modules/
+.DS_Store
+
+# Do not ignore data directory because it contains the settings file we generated, but do ignore any temporary testing files
+data/history/

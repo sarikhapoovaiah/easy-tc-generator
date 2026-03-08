@@ -1,0 +1,113 @@
+{
+  "sessionId": "mmi1qvv5yspf3r",
+  "requirement": "Jira Ticket: Functional Testing of Contact Channel Buttons\nSummary: Verify functionality and form redirection for \"Get a Demo,\" \"Get Pricing,\" and other contact buttons on the VWO Contact Us page. \nIssue Type: Task / Test Case\nDescription:\nThe goal of this task is to ensure that all primary call-to-action (CTA) buttons on the VWO Contact Us page correctly redirect users to their respective forms or support channels. This is critical for lead generation and customer support accessibility. \n\nURL: https://vwo.com/contact-us/\nTest Steps & Expected Results\nStep \tAction\tExpected Result\n1\tClick \"Get a Demo\"\tRedirects to the Schedule a Demo page with the lead capture form visible.\n2\tClick \"Get Pricing\"\tRedirects to the Pricing & Plans page.\n3\tClick \"Talk to Sales\"\tOpens the sales contact form or triggers the primary sales enquiry workflow.\n4\tClick \"Become a Partner\"\tRedirects to the Partner Program page.\n5\tClick \"Get Support\"\tNavigates to the Customer Support portal or knowledge base.\n6\tClick \"All Other Queries\"\tDisplays a general contact form or provides the global support email (support@vwo.com).\nAcceptance Criteria\nAll buttons must be clickable and visible on desktop and mobile browsers.\nEach button must land on the correct URL without 404 errors.\nTracking events (e.g., Google Analytics or VWO's own tracking) should trigger upon button click.\nAny associated forms (like the demo request) must load correctly with all mandatory fields. \n\nPriority: High\nLabels: QA, Functional-Testing, Lead-Gen, VWO-Contact",
+  "provider": "ollama",
+  "testCases": [
+    {
+      "id": "TC-001",
+      "summary": "Verify functionality and form redirection for 'Get a Demo' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Get a Demo' button.",
+        "Verify the user is redirected to the scheduled demo page with the lead capture form visible.",
+        "Verify the placeholder text in the lead capture form is displayed correctly.",
+        "Verify the page title reflects the 'Get a Demo' button."
+      ],
+      "expectedResult": "User is successfully redirected to the scheduled demo page with the lead capture form visible. Placeholder text is displayed correctly. Title reflects the button.",
+      "type": "Functional",
+      "priority": "High"
+    },
+    {
+      "id": "TC-002",
+      "summary": "Verify functionality and form redirection for 'Get Pricing' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Get Pricing' button.",
+        "Verify the user is redirected to the Pricing & Plans page.",
+        "Verify the page title reflects the 'Get Pricing' button.",
+        "Verify the pricing information displayed is accurate based on the selected plan."
+      ],
+      "expectedResult": "User is successfully redirected to the Pricing & Plans page. Page title reflects the 'Get Pricing' button.",
+      "type": "Functional",
+      "priority": "High"
+    },
+    {
+      "id": "TC-003",
+      "summary": "Verify functionality and form redirection for 'Talk to Sales' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Talk to Sales' button.",
+        "Verify the user is redirected to the sales contact form or triggers the primary sales enquiry workflow.",
+        "Verify the form is correctly structured and contains required fields.",
+        "Verify that the form submission is functioning correctly."
+      ],
+      "expectedResult": "User is redirected to the sales contact form or triggers the primary sales enquiry workflow. The form structure is correct and functional.  Submission is working.",
+      "type": "Functional",
+      "priority": "High"
+    },
+    {
+      "id": "TC-004",
+      "summary": "Verify functionality and form redirection for 'Become a Partner' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Become a Partner' button.",
+        "Verify the user is redirected to the Partner Program page.",
+        "Verify the page title reflects the 'Become a Partner' button.",
+        "Verify the partner program page content is relevant to the target user."
+      ],
+      "expectedResult": "User is redirected to the Partner Program page.  Page title reflects the 'Become a Partner' button.",
+      "type": "Functional",
+      "priority": "High"
+    },
+    {
+      "id": "TC-005",
+      "summary": "Verify functionality and form redirection for 'Get Support' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Get Support' button.",
+        "Verify the user is redirected to the Customer Support portal or knowledge base.",
+        "Verify the page content is relevant to the support request (e.g., category, problem)."
+      ],
+      "expectedResult": "User is redirected to the Customer Support portal or knowledge base. The content is relevant to the support request.",
+      "type": "Functional",
+      "priority": "High"
+    },
+    {
+      "id": "TC-006",
+      "summary": "Verify functionality and form redirection for 'All Other Queries' button",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Click the 'Get Support' button.",
+        "Verify the user is redirected to the Customer Support portal or knowledge base.",
+        "Verify the page content is relevant to the support request (e.g., category, problem)."
+      ],
+      "expectedResult": "User is redirected to the Customer Support portal or knowledge base.  The content is relevant to the support request.",
+      "type": "Functional",
+      "priority": "Medium"
+    },
+    {
+      "id": "TC-007",
+      "summary": "Verify redirection to correct URL (Check for 404 errors)",
+      "preconditions": "User is on the VWO Contact Us page.",
+      "steps": [
+        "Navigate to the VWO Contact Us page.",
+        "Attempt to click 'Get a Demo' button.  Verify it redirects to the correct page.",
+        "Attempt to click 'Get Pricing' button. Verify it redirects to the correct page.",
+        "Attempt to click 'Talk to Sales' button. Verify it redirects to the correct page.",
+        "Attempt to click 'Become a Partner' button. Verify it redirects to the correct page.",
+        "Attempt to click 'Get Support' button. Verify it redirects to the correct page."
+      ],
+      "expectedResult": "All buttons redirect to the correct URL without 404 errors.",
+      "type": "Functional",
+      "priority": "High"
+    }
+  ],
+  "rawOutput": "```json\n[\n  {\n    \"id\": \"TC-001\",\n    \"summary\": \"Verify functionality and form redirection for 'Get a Demo' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Get a Demo' button.\",\n      \"Verify the user is redirected to the scheduled demo page with the lead capture form visible.\",\n      \"Verify the placeholder text in the lead capture form is displayed correctly.\",\n      \"Verify the page title reflects the 'Get a Demo' button.\"\n    ],\n    \"expectedResult\": \"User is successfully redirected to the scheduled demo page with the lead capture form visible. Placeholder text is displayed correctly. Title reflects the button.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  },\n  {\n    \"id\": \"TC-002\",\n    \"summary\": \"Verify functionality and form redirection for 'Get Pricing' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Get Pricing' button.\",\n      \"Verify the user is redirected to the Pricing & Plans page.\",\n      \"Verify the page title reflects the 'Get Pricing' button.\",\n      \"Verify the pricing information displayed is accurate based on the selected plan.\"\n    ],\n    \"expectedResult\": \"User is successfully redirected to the Pricing & Plans page. Page title reflects the 'Get Pricing' button.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  },\n  {\n    \"id\": \"TC-003\",\n    \"summary\": \"Verify functionality and form redirection for 'Talk to Sales' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Talk to Sales' button.\",\n      \"Verify the user is redirected to the sales contact form or triggers the primary sales enquiry workflow.\",\n      \"Verify the form is correctly structured and contains required fields.\",\n      \"Verify that the form submission is functioning correctly.\"\n    ],\n    \"expectedResult\": \"User is redirected to the sales contact form or triggers the primary sales enquiry workflow. The form structure is correct and functional.  Submission is working.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  },\n  {\n    \"id\": \"TC-004\",\n    \"summary\": \"Verify functionality and form redirection for 'Become a Partner' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Become a Partner' button.\",\n      \"Verify the user is redirected to the Partner Program page.\",\n      \"Verify the page title reflects the 'Become a Partner' button.\",\n      \"Verify the partner program page content is relevant to the target user.\"\n    ],\n    \"expectedResult\": \"User is redirected to the Partner Program page.  Page title reflects the 'Become a Partner' button.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  },\n  {\n    \"id\": \"TC-005\",\n    \"summary\": \"Verify functionality and form redirection for 'Get Support' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Get Support' button.\",\n      \"Verify the user is redirected to the Customer Support portal or knowledge base.\",\n      \"Verify the page content is relevant to the support request (e.g., category, problem).\"\n    ],\n    \"expectedResult\": \"User is redirected to the Customer Support portal or knowledge base. The content is relevant to the support request.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  },\n  {\n    \"id\": \"TC-006\",\n    \"summary\": \"Verify functionality and form redirection for 'All Other Queries' button\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Click the 'Get Support' button.\",\n      \"Verify the user is redirected to the Customer Support portal or knowledge base.\",\n      \"Verify the page content is relevant to the support request (e.g., category, problem).\"\n    ],\n    \"expectedResult\": \"User is redirected to the Customer Support portal or knowledge base.  The content is relevant to the support request.\",\n    \"type\": \"Functional\",\n    \"priority\": \"Medium\"\n  },\n  {\n    \"id\": \"TC-007\",\n    \"summary\": \"Verify redirection to correct URL (Check for 404 errors)\",\n    \"preconditions\": \"User is on the VWO Contact Us page.\",\n    \"steps\": [\n      \"Navigate to the VWO Contact Us page.\",\n      \"Attempt to click 'Get a Demo' button.  Verify it redirects to the correct page.\",\n      \"Attempt to click 'Get Pricing' button. Verify it redirects to the correct page.\",\n      \"Attempt to click 'Talk to Sales' button. Verify it redirects to the correct page.\",\n      \"Attempt to click 'Become a Partner' button. Verify it redirects to the correct page.\",\n      \"Attempt to click 'Get Support' button. Verify it redirects to the correct page.\"\n    ],\n    \"expectedResult\": \"All buttons redirect to the correct URL without 404 errors.\",\n    \"type\": \"Functional\",\n    \"priority\": \"High\"\n  }\n]\n```\n\n",
+  "createdAt": "2026-03-08T17:49:06.651Z"
+}
